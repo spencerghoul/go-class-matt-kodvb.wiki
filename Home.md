@@ -1,4 +1,4 @@
-Welcome to the go-hello-test-subtest wiki!
+Welcome to my tiny Go wiki!
 
 ![](https://cdn.thenewstack.io/media/2022/05/57bb2a1f-golang.png)
 
